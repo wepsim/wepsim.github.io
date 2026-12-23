@@ -1,9 +1,9 @@
 
 | 📖 [The WepSIM website  ](https://wepsim.github.io/)              | 📖  [WepSIM documentation](https://wepsim.github.io/info/) | 🛠️  [The WepSIM simulator](https://wepsim.github.io/wepsim/) |
-| ----------------------------------------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------- |
+| ------------------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------------- |
 | 🔁 [Command-line Tester](https://github.com/wepsim/tester#readme) | ⏳ [WepSIM history](https://wepsim.github.io/evolution/)   | 📈 [Usage Statistics](https://lookerstudio.google.com/reporting/6c7aafbd-2c6b-4a86-91a2-3db55b03225a) |
 
-# The WepSIM website
+# The WepSIM website repo
 
 [![License: LGPL v3](https://img.shields.io/badge/License-LGPL%20v3-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0)
 [![Release](https://img.shields.io/badge/Stable-2.6.0-green.svg)](https://github.com/wepsim/wepsim/releases/tag/v2.6.0)
@@ -81,5 +81,4 @@
 	</table>
 	</ul>
 </html>
-
 
