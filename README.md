@@ -1,5 +1,5 @@
 
-| 📖 [The WepSIM website  ](https://wepsim.github.io/)              | 📖  [WepSIM documentation](https://wepsim.github.io/info/) | 🛠️  [The WepSIM simulator](https://wepsim.github.io/wepsim/) |
+| 📖 [The WepSIM website  ](https://wepsim.github.io/) <-           | 📖  [WepSIM documentation](https://wepsim.github.io/info/) | 🛠️  [The WepSIM simulator](https://wepsim.github.io/wepsim/) |
 | ------------------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------------------- |
 | 🔁 [Command-line Tester](https://github.com/wepsim/tester#readme) | ⏳ [WepSIM history](https://wepsim.github.io/evolution/)   | 📈 [Usage Statistics](https://lookerstudio.google.com/reporting/6c7aafbd-2c6b-4a86-91a2-3db55b03225a) |
 
